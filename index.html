@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theo GUT Life Tattoo</title>
+  <meta name="description" content="Professionelle Tattoo-Website fuer Theo GUT Life Tattoo mit Terminanfrage, Galerie, Admin-Bereich und Shop-Verwaltung.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand-lockup">
+        <p class="eyebrow">Theo GUT Life Tattoo</p>
+        <a class="brand" id="brandTrigger" href="#top">Ink with character.</a>
+      </div>
+      <nav class="site-nav">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#termin">Termin</a>
+        <a href="#shop">Shop</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Tattoo Studio mit Handschrift</p>
+          <h1>Starke Tattoos. Klarer Ablauf. Ein Studio, das Haltung zeigt.</h1>
+          <p class="lead">Theo GUT Life Tattoo steht fuer individuelle Motive, ehrliche Beratung und einen professionellen Terminprozess. Von der ersten Anfrage bis zur bestaetigten Session bekommt jeder Kunde einen klaren, fairen und verbindlichen Ablauf.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#termin">Wunschtermin anfragen</a>
+            <a class="button button-secondary" href="#galerie">Arbeiten ansehen</a>
+          </div>
+          <ul class="hero-points">
+            <li>Individuelle Designs statt Standardmotive</li>
+            <li>Saubere Terminverwaltung mit Bestaetigung</li>
+            <li>Spaeter erweiterbar um vollen Online-Shop</li>
+          </ul>
+        </div>
+        <div class="hero-panel">
+          <div class="hero-card">
+            <span class="card-kicker">Studio Fokus</span>
+            <h2>Praezision, Vertrauen und Verbindlichkeit</h2>
+            <p>Tattoos brauchen Vorbereitung. Deshalb wird jede Anfrage vorab geprueft, bestaetigt und sauber abgestimmt. So bleibt genug Zeit fuer Motiv, Platzierung und ein professionelles Ergebnis.</p>
+          </div>
+          <div class="hero-stats">
+            <article><strong>1</strong><span>Anfrage senden</span></article>
+            <article><strong>2</strong><span>Termin bestaetigen</span></article>
+            <article><strong>3</strong><span>Session erleben</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-grid info-band" id="leistungen">
+        <div>
+          <p class="eyebrow">Leistungen</p>
+          <h2>Was wir auf der Website direkt abbilden</h2>
+        </div>
+        <div class="card-grid">
+          <article class="info-card"><h3>Termin-Anfrage</h3><p>Kunden senden Wunschdatum, Uhrzeit, Motividee, Groesse und Kontaktdaten in einem klaren Formular.</p></article>
+          <article class="info-card"><h3>Persoenliche Rueckmeldung</h3><p>Jede Anfrage wird individuell geprueft, damit Termin, Motiv und Umfang sauber abgestimmt werden koennen.</p></article>
+          <article class="info-card"><h3>Studio Galerie</h3><p>Die Website zeigt ausgewaehlte Arbeiten und gibt einen Eindruck vom Stil und Anspruch des Studios.</p></article>
+          <article class="info-card"><h3>Studio Shop</h3><p>Pflegeprodukte, Gutscheine und ausgewaehlter Merch koennen spaeter direkt auf der Website angeboten werden.</p></article>
+        </div>
+      </section>
+
+      <section class="section-grid gallery-section" id="galerie">
+        <div class="section-heading">
+          <p class="eyebrow">Galerie</p>
+          <h2>Arbeiten und Stil von Theo GUT Life Tattoo</h2>
+          <p>Die Galerie zeigt ausgewaehlte Arbeiten und vermittelt den visuellen Stil des Studios.</p>
+        </div>
+        <div id="galleryGrid" class="gallery-grid"></div>
+      </section>
+
+      <section class="section-grid booking-section" id="termin">
+        <div class="section-heading">
+          <p class="eyebrow">Termin</p>
+          <h2>Wunschtermin anfragen</h2>
+          <p>Jede Anfrage wird geprueft, damit Motiv, Dauer und Vorbereitung sauber abgestimmt werden koennen.</p>
+        </div>
+        <div class="booking-layout">
+          <form id="bookingForm" class="glass-card booking-form">
+            <div class="form-grid">
+              <label><span>Name</span><input type="text" name="name" placeholder="Vor- und Nachname" required></label>
+              <label><span>E-Mail</span><input type="email" name="email" placeholder="name@mail.de" required></label>
+              <label><span>Telefon</span><input type="tel" name="phone" placeholder="+49 ..." required></label>
+              <label><span>Wunschdatum</span><input type="date" name="date" required></label>
+              <label><span>Wunschuhrzeit</span><input type="time" name="time" required></label>
+              <label><span>Koerperstelle</span><input type="text" name="placement" placeholder="z. B. Unterarm" required></label>
+              <label><span>Groesse</span><input type="text" name="size" placeholder="z. B. 15 cm" required></label>
+              <label><span>Budget</span><input type="text" name="budget" placeholder="z. B. 250 - 400 EUR"></label>
+            </div>
+            <label><span>Motiv / Beschreibung</span><textarea name="idea" rows="5" placeholder="Beschreibe dein Motiv, Stil und besondere Wuensche." required></textarea></label>
+            <label class="checkbox-line">
+              <input type="checkbox" name="policyAccepted" required>
+              <span>Ich habe die Termin- und Ausfallregelung gelesen und akzeptiert.</span>
+            </label>
+            <div class="form-actions">
+              <button class="button button-primary" type="submit">Anfrage absenden</button>
+              <p id="bookingMessage" class="form-message" aria-live="polite"></p>
+            </div>
+          </form>
+
+          <aside class="policy-panel">
+            <div class="glass-card policy-card">
+              <p class="eyebrow">Ausfallregelung</p>
+              <h3>Absage bis 24 Stunden vorher kostenlos</h3>
+              <p>Wer einen Termin fest reserviert, blockiert diese Zeit exklusiv im Studio. Wenn Kunden gar nicht erscheinen oder sehr spaet absagen, kann dieser Zeitraum oft nicht mehr neu vergeben werden.</p>
+              <p>Deshalb wird bei Nichterscheinen oder bei einer Absage unter 24 Stunden vorher eine Pauschalgebuehr von <strong>50 EUR</strong> erhoben. Eine Absage bis mindestens 24 Stunden vor dem Termin bleibt kostenlos.</p>
+              <p>Diese Regelung sorgt fuer Fairness, Planungssicherheit und dafuer, dass reservierte Tattoo-Zeiten verbindlich behandelt werden.</p>
+            </div>
+            <div class="glass-card contact-card">
+              <p class="eyebrow">Kontakt</p>
+              <h3>Direkter Studiokontakt</h3>
+              <p id="studioMailText">E-Mail: kontakt@theogutlife-tattoo.de</p>
+              <p>Fuer Rueckfragen, Terminwuensche und Abstimmungen ist das Studio direkt erreichbar.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-grid shop-section" id="shop">
+        <div class="section-heading">
+          <p class="eyebrow">Shop</p>
+          <h2>Merch und Pflegeprodukte spaeter direkt mit verwalten</h2>
+          <p>Der Shop-Bereich ist vorbereitet fuer Pflegeprodukte, Gutscheine und ausgesuchten Studio-Merch.</p>
+        </div>
+        <div id="shopGrid" class="shop-grid"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <div id="adminGateway" class="hidden admin-overlay">
+    <div class="admin-overlay-backdrop"></div>
+    <section class="admin-overlay-panel">
+      <button id="closeAdminGateway" class="close-admin" type="button" aria-label="Admin schliessen">x</button>
+      <div class="admin-login glass-card">
+        <div>
+          <p class="eyebrow">Studio Zugang</p>
+          <h3>Geschuetzter Login</h3>
+          <p>Nur berechtigte Studio-Mitarbeiter erhalten Zugriff auf die interne Verwaltung.</p>
+        </div>
+        <form id="adminLoginForm" class="inline-form">
+          <input type="password" name="accessKey" placeholder="Zugangsschluessel" required>
+          <button class="button button-secondary" type="submit">Bereich oeffnen</button>
+        </form>
+        <p id="adminLoginMessage" class="form-message" aria-live="polite"></p>
+      </div>
+
+      <section id="adminPanel" class="admin-panel hidden">
+        <div class="section-heading">
+          <p class="eyebrow">Admin</p>
+          <h2>Studioverwaltung fuer Termine, Galerie und Shop</h2>
+          <p>Dieser Bereich ist fuer die interne Pflege gedacht. Die Daten werden aktuell lokal im Browser gespeichert und koennen spaeter an ein echtes Backend angebunden werden.</p>
+        </div>
+        <div class="admin-toolbar">
+          <p class="status-badge">Admin aktiv</p>
+          <button id="logoutButton" class="button button-secondary" type="button">Logout</button>
+        </div>
+        <div class="admin-grid">
+          <section class="glass-card admin-card">
+            <h3>Termin-Anfragen</h3>
+            <div id="requestList" class="request-list"></div>
+          </section>
+          <section class="glass-card admin-card">
+            <h3>Galerie verwalten</h3>
+            <form id="galleryForm" class="stack-form">
+              <input type="text" name="title" placeholder="Bildtitel" required>
+              <input type="text" name="style" placeholder="Stil / Kategorie" required>
+              <input type="file" name="image" accept="image/*" required>
+              <button class="button button-primary" type="submit">Foto hochladen</button>
+            </form>
+            <div id="galleryAdminList" class="admin-list"></div>
+          </section>
+          <section class="glass-card admin-card">
+            <h3>Shop verwalten</h3>
+            <form id="productForm" class="stack-form">
+              <input type="hidden" name="productId">
+              <input type="text" name="name" placeholder="Produktname" required>
+              <input type="text" name="price" placeholder="Preis, z. B. 24,90 EUR" required>
+              <textarea name="description" rows="4" placeholder="Kurze Beschreibung" required></textarea>
+              <button class="button button-primary" type="submit">Produkt speichern</button>
+            </form>
+            <div id="productAdminList" class="admin-list"></div>
+          </section>
+          <section class="glass-card admin-card">
+            <h3>Studio Einstellungen</h3>
+            <form id="settingsForm" class="stack-form">
+              <input type="email" name="studioEmail" placeholder="Studio E-Mail" required>
+              <button class="button button-primary" type="submit">E-Mail speichern</button>
+            </form>
+          </section>
+        </div>
+      </section>
+    </section>
+  </div>
+
+  <template id="requestTemplate">
+    <article class="request-item">
+      <div class="request-topline">
+        <h4></h4>
+        <span class="request-status"></span>
+      </div>
+      <p class="request-meta"></p>
+      <p class="request-idea"></p>
+      <div class="request-actions">
+        <button class="button button-primary approve-button" type="button">Bestaetigen</button>
+        <button class="button button-secondary reject-button" type="button">Ablehnen</button>
+      </div>
+    </article>
+  </template>
+
+  <template id="galleryTemplate">
+    <article class="gallery-card">
+      <img alt="">
+      <div class="gallery-copy">
+        <h3></h3>
+        <p></p>
+      </div>
+    </article>
+  </template>
+
+  <template id="productTemplate">
+    <article class="shop-card">
+      <div class="product-badge">Studio Shop</div>
+      <h3></h3>
+      <p class="product-description"></p>
+      <p class="product-price"></p>
+    </article>
+  </template>
+
+  <template id="adminListItemTemplate">
+    <article class="admin-list-item">
+      <div>
+        <h4></h4>
+        <p></p>
+      </div>
+      <div class="request-actions">
+        <button class="button button-secondary edit-button" type="button">Bearbeiten</button>
+        <button class="button button-secondary delete-button" type="button">Loeschen</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
